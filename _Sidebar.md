@@ -2,41 +2,6 @@
 
 - [🏠 Accueil](Home)
 <details>
-  <summary><b>tables rondes</b></summary>
-  <ul>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/le_metier_de_data_analyste'>le metier de data analyste</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/surmonter_les_difficultes_d_ascension_dans_le_monde_tech'>surmonter les difficultes d ascension dans le monde tech</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/le_nettoyage_des_donnees'>le nettoyage des donnees</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/la_visualisation_des_donnees'>la visualisation des donnees</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/comment_trouver_du_travail_apres_thp-vol4'>comment trouver du travail apres thp-vol4</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/le_bien-etre_et_le_bien-vivre_du_dev'>le bien-etre et le bien-vivre du dev</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/mettre_en_place_des_dashboards_automatises'>mettre en place des dashboards automatises</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/presenter_ses_resultats_de_manirere_impactante'>presenter ses resultats de manirere impactante</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/librairies_python_data'>librairies python data</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/etre_freelance_apres_thp-vol1'>etre freelance apres thp-vol1</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/l_insertion_pro_selon_les_alumni_tous_frais'>l insertion pro selon les alumni tous frais</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/qualites_a_developper_pour_la_vie_pro'>qualites a developper pour la vie pro</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/data_et_gestion_de_projet'>data et gestion de projet</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/comment_trouver_du_travail_apres_thp-vol3'>comment trouver du travail apres thp-vol3</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/le_traitement_et_lanalyse_de_donnees'>le traitement et lanalyse de donnees</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/comment_trouver_du_travail_apres_thp-vol2'>comment trouver du travail apres thp-vol2</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/comment_creer_et_maintenir_une_commu_thp_dans_sa_ville'>comment creer et maintenir une commu thp dans sa ville</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/apprendre_sql_et_le_modele_relationnel'>apprendre sql et le modele relationnel</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/5_legendes_urbaine_sur_le_marche_du_recrutement_tech_vrai_ou_faux'>5 legendes urbaine sur le marche du recrutement tech vrai ou faux</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/comment_trouver_un_travail_ou_un_stage'>comment trouver un travail ou un stage</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/tips_and_tricks_d_alumnis-mieux_coder'>tips and tricks d alumnis-mieux coder</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/le_quotidien_de_dev'>le quotidien de dev</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/comment_trouver_du_travail_apres_thp-vol1'>comment trouver du travail apres thp-vol1</a></li>
-  </ul>
-</details>
-<details>
-  <summary><b>sommaires</b></summary>
-  <ul>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/tables_rondes'>tables rondes</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/liste_projets_data_analyse'>liste projets data analyse</a></li>
-  </ul>
-</details>
-<details>
   <summary><b>discord</b></summary>
   <ul>
     <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/invitation_sur_le_discord'>invitation sur le discord</a></li>
@@ -62,13 +27,41 @@
     <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/presente_toi'>presente toi</a></li>
     <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/telecharger_installer'>telecharger installer</a></li>
     <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/chaines_vocales'>chaines vocales</a></li>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/tuto_discord'>tuto discord</a></li>
   </ul>
 </details>
 <details>
-  <summary><b>sommaire</b></summary>
+  <summary><b>sommaires</b></summary>
   <ul>
-    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/tuto_discord'>tuto discord</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/tables_rondes'>tables rondes</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/liste_projets_data_analyse'>liste projets data analyse</a></li>
+  </ul>
+</details>
+<details>
+  <summary><b>tables rondes</b></summary>
+  <ul>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/le_metier_de_data_analyste'>le metier de data analyste</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/surmonter_les_difficultes_d_ascension_dans_le_monde_tech'>surmonter les difficultes d ascension dans le monde tech</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/le_nettoyage_des_donnees'>le nettoyage des donnees</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/la_visualisation_des_donnees'>la visualisation des donnees</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/comment_trouver_du_travail_apres_thp-vol4'>comment trouver du travail apres thp-vol4</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/le_bien-etre_et_le_bien-vivre_du_dev'>le bien-etre et le bien-vivre du dev</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/mettre_en_place_des_dashboards_automatises'>mettre en place des dashboards automatises</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/presenter_ses_resultats_de_manirere_impactante'>presenter ses resultats de manirere impactante</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/librairies_python_data'>librairies python data</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/etre_freelance_apres_thp-vol1'>etre freelance apres thp-vol1</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/l_insertion_pro_selon_les_alumni_tous_frais'>l insertion pro selon les alumni tous frais</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/qualites_a_developper_pour_la_vie_pro'>qualites a developper pour la vie pro</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/data_et_gestion_de_projet'>data et gestion de projet</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/comment_trouver_du_travail_apres_thp-vol3'>comment trouver du travail apres thp-vol3</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/le_traitement_et_lanalyse_de_donnees'>le traitement et lanalyse de donnees</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/comment_trouver_du_travail_apres_thp-vol2'>comment trouver du travail apres thp-vol2</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/comment_creer_et_maintenir_une_commu_thp_dans_sa_ville'>comment creer et maintenir une commu thp dans sa ville</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/apprendre_sql_et_le_modele_relationnel'>apprendre sql et le modele relationnel</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/5_legendes_urbaine_sur_le_marche_du_recrutement_tech_vrai_ou_faux'>5 legendes urbaine sur le marche du recrutement tech vrai ou faux</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/comment_trouver_un_travail_ou_un_stage'>comment trouver un travail ou un stage</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/tips_and_tricks_d_alumnis-mieux_coder'>tips and tricks d alumnis-mieux coder</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/le_quotidien_de_dev'>le quotidien de dev</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/comment_trouver_du_travail_apres_thp-vol1'>comment trouver du travail apres thp-vol1</a></li>
   </ul>
 </details>
 <details>
