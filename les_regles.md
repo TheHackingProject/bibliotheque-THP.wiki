@@ -1,4 +1,4 @@
-[Index Bibliothèque THP](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki) > [Discord](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/sommaires/tuto_discord.md) > Les règles
+[Index Bibliothèque THP](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki) > [Discord](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/sommaires/tuto_discord.md) > Les règles
 
 ___
 
@@ -11,6 +11,6 @@ Dans les chaînes #bienvenue et #règles, tu trouveras toutes les règles liées
 
 <div align="center">
 
-[⬅️ - Précédent](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/la_barre_laterale.md) - [Suivant - ➡️](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/les_chaines.md)
+[⬅️ - Précédent](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/la_barre_laterale.md) - [Suivant - ➡️](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/les_chaines.md)
 
 </div>

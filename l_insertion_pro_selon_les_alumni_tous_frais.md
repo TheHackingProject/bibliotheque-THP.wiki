@@ -1,4 +1,4 @@
-[Index Bibliothèque THP](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki) > [Tables Rondes](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/sommaires/tables_rondes.md) > L'insertion pro selon les alumni tous frais
+[Index Bibliothèque THP](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki) > [Tables Rondes](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/sommaires/tables_rondes.md) > L'insertion pro selon les alumni tous frais
 
 ___
 

@@ -1,4 +1,4 @@
-[Index Bibliothèque THP](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki) > Discord
+[Index Bibliothèque THP](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki) > Discord
 
 ___
 
@@ -18,25 +18,25 @@ Ne t'en fais pas, avec ce tutoriel, tu auras les armes pour utiliser Discord ave
 
 ## 📚 Sommaires
 
-- [C'est quoi Discord ?](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/cest_quoi_discord.md)
-- [Philosophie de Discord à THP](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/philosophie_de_discord_a_thp.md)
-- [Invitation sur le Discord](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/invitation_sur_le_discord.md)
-- [Email](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/email.md)
-- [Connexion](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/connexion.md)
-- [Télécharger Discord](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/telecharger_discord.md)
-- [Télécharger, installer](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/telecharger_installer.md)
-- [Sur Discord](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/sur_discord.md)
-- [Rôle "Présentation en cours et profil non complet"](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/role_presentation_en_cours_et_profil_non_complet.md)
-- [Informations de profil](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/informations_de_profil.md)
-- [Photo de profil](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/photo_de_profil.md)
-- [Paramètres](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/parametres.md)
-- [Discord](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/discord.md)
-- [La barre latérale](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/la_barre_laterale.md)
-- [Les règles](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/les_regles.md)
-- [Les chaînes](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/les_chaines.md)
-- [Chaînes vocales](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/chaines_vocales.md)
-- [Naviguer](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/naviguer.md)
-- [Présente-toi](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/presente-toi.md)
-- [Formatage](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/formatage.md)
-- [Les règles de notre Discord](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/les_regles_de_notre_discord.md)
-- [Respect des règles](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/respect_des_regles.md)
+- [C'est quoi Discord ?](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/cest_quoi_discord.md)
+- [Philosophie de Discord à THP](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/philosophie_de_discord_a_thp.md)
+- [Invitation sur le Discord](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/invitation_sur_le_discord.md)
+- [Email](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/email.md)
+- [Connexion](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/connexion.md)
+- [Télécharger Discord](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/telecharger_discord.md)
+- [Télécharger, installer](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/telecharger_installer.md)
+- [Sur Discord](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/sur_discord.md)
+- [Rôle "Présentation en cours et profil non complet"](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/role_presentation_en_cours_et_profil_non_complet.md)
+- [Informations de profil](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/informations_de_profil.md)
+- [Photo de profil](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/photo_de_profil.md)
+- [Paramètres](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/parametres.md)
+- [Discord](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/discord.md)
+- [La barre latérale](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/la_barre_laterale.md)
+- [Les règles](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/les_regles.md)
+- [Les chaînes](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/les_chaines.md)
+- [Chaînes vocales](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/chaines_vocales.md)
+- [Naviguer](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/naviguer.md)
+- [Présente-toi](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/presente-toi.md)
+- [Formatage](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/formatage.md)
+- [Les règles de notre Discord](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/les_regles_de_notre_discord.md)
+- [Respect des règles](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/respect_des_regles.md)

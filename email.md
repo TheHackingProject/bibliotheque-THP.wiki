@@ -1,4 +1,4 @@
-[Index Bibliothèque THP](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki) > [Discord](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/sommaires/tuto_discord.md) > Email
+[Index Bibliothèque THP](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki) > [Discord](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/sommaires/tuto_discord.md) > Email
 
 ___
 
@@ -11,6 +11,6 @@ Il te suffit de faire une inscription / connexion classique.
 
 <div align="center">
 
-[⬅️ - Précédent](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/invitation_sur_le_discord.md) - [Suivant - ➡️](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/connexion.md)
+[⬅️ - Précédent](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/invitation_sur_le_discord.md) - [Suivant - ➡️](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/connexion.md)
 
 </div>

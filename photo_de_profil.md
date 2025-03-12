@@ -1,4 +1,4 @@
-[Index Bibliothèque THP](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki) > [Discord](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/sommaires/tuto_discord.md) > Photo de profil
+[Index Bibliothèque THP](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki) > [Discord](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/sommaires/tuto_discord.md) > Photo de profil
 
 ___
 
@@ -15,6 +15,6 @@ Pour ceci, tu peux aller dans le menu pour éditer son compte, en cliquant sur l
 
 <div align="center">
 
-[⬅️ - Précédent](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/informations_de_profil.md) - [Suivant - ➡️](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/tuto_discord/parametres.md)
+[⬅️ - Précédent](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/informations_de_profil.md) - [Suivant - ➡️](https://github.com/TheHackingProject/bibliotheque-THP/wiki/wiki/wiki/wiki/tuto_discord/parametres.md)
 
 </div>
