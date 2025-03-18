@@ -44,6 +44,14 @@
   </ul>
 </details>
 <details>
+  <summary><b>outils</b></summary>
+  <ul>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/outil_html'>outil html</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/outil_css'>outil css</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/sommaire_outils'>sommaire outils</a></li>
+  </ul>
+</details>
+<details>
   <summary><b>tables rondes</b></summary>
   <ul>
     <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/le_metier_de_data_analyste'>le metier de data analyste</a></li>
@@ -67,6 +75,7 @@
 <details>
   <summary><b>templates</b></summary>
   <ul>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/modele_sommaire'>modele sommaire</a></li>
     <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/modele_note'>modele note</a></li>
   </ul>
 </details>
