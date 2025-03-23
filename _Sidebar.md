@@ -52,6 +52,12 @@
   </ul>
 </details>
 <details>
+  <summary><b>spécialisations</b></summary>
+  <ul>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/liste_spécialisations'>liste spécialisations</a></li>
+  </ul>
+</details>
+<details>
   <summary><b>tables rondes</b></summary>
   <ul>
     <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/le_metier_de_data_analyste'>le metier de data analyste</a></li>
