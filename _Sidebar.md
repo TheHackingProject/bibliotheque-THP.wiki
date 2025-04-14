@@ -48,6 +48,7 @@
   <ul>
     <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/outil_html'>outil html</a></li>
     <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/outil_css'>outil css</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/outil_github'>outil github</a></li>
     <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/sommaire_outils'>sommaire outils</a></li>
   </ul>
 </details>
