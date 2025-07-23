@@ -44,6 +44,14 @@
   </ul>
 </details>
 <details>
+  <summary><b>formations</b></summary>
+  <ul>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/ressources_pedagogique_externe'>ressources pedagogique externe</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/liste_formations_non_intensive'>liste formations non intensive</a></li>
+    <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/liste_formations_intensive'>liste formations intensive</a></li>
+  </ul>
+</details>
+<details>
   <summary><b>outils</b></summary>
   <ul>
     <li><a href='https://github.com/TheHackingProject/bibliotheque-THP/wiki/sommaire_outils'>sommaire outils</a></li>
